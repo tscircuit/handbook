@@ -62,72 +62,7 @@ Use this second view to show scale, a connection, a control or the product in th
 
 **Image link or attachment name** [Link or filename]
 
-## 4. Alternative 1
-
-Price the three closest ways the buyer could do the same job, including DIY. Use the same currency as section 1. Compare equivalent configurations and include required accessories.
-
-| Product or workaround and configuration | Comparable unit price | Listing URL or itemized cost source | Date checked |
-| --- | ---: | --- | --- |
-| [Name, model and contents] | [Amount] | [Link or attachment] | [Date] |
-
-**Photo, listing screenshot or DIY sketch** — Show the configuration you priced.
-
-<table>
-<tr><td width="900" height="400">
-
-<!-- Insert the image for alternative 1 here. -->
-&nbsp;
-
-</td></tr>
-</table>
-
-**Image source or attachment name** [Listing link, photo credit or filename]
-
-**Trade-off against our product** [What price or feature difference would this buyer care about?]
-
-## 5. Alternative 2
-
-| Product or workaround and configuration | Comparable unit price | Listing URL or itemized cost source | Date checked |
-| --- | ---: | --- | --- |
-| [Name, model and contents] | [Amount] | [Link or attachment] | [Date] |
-
-**Photo, listing screenshot or DIY sketch** — Show the configuration you priced.
-
-<table>
-<tr><td width="900" height="400">
-
-<!-- Insert the image for alternative 2 here. -->
-&nbsp;
-
-</td></tr>
-</table>
-
-**Image source or attachment name** [Listing link, photo credit or filename]
-
-**Trade-off against our product** [What price or feature difference would this buyer care about?]
-
-## 6. Alternative 3
-
-| Product or workaround and configuration | Comparable unit price | Listing URL or itemized cost source | Date checked |
-| --- | ---: | --- | --- |
-| [Name, model and contents] | [Amount] | [Link or attachment] | [Date] |
-
-**Photo, listing screenshot or DIY sketch** — Show the configuration you priced.
-
-<table>
-<tr><td width="900" height="400">
-
-<!-- Insert the image for alternative 3 here. -->
-&nbsp;
-
-</td></tr>
-</table>
-
-**Image source or attachment name** [Listing link, photo credit or filename]
-
-**Trade-off against our product** [What price or feature difference would this buyer care about?]
-
-## 7. Unit cost and target price
+## 4. Unit cost and target price
 
 Estimate the cost of **one packaged, sellable unit** in a **100-unit production run**. Enter zero where a cost does not apply.
 
@@ -155,7 +90,33 @@ Use the **grand total per assembled board** for the board line. Check the estima
 
 For example, a $48 board and $2 packaging give $50 unit COGS. The 2× target is **$100**, a 50% gross margin. A comparable $120 alternative costs the buyer $20 more.
 
-## 8. First 100 sales and decision
+## 5. Cost breakdown
+
+Show where the packaged unit cost at 100 units goes, as a pie chart of the cost lines. Use the same quote as section 4.
+
+<table>
+<tr><td width="900" height="400">
+
+<!-- Insert the cost breakdown pie chart here. -->
+&nbsp;
+
+</td></tr>
+</table>
+
+**Cost lines per unit at 100 units**
+
+| Cost line | Per unit | Share of total |
+| --- | ---: | ---: |
+| [Line, e.g. main chip, PCB fab, shipping and duty] | [Amount] | [%] |
+| [Line] | [Amount] | [%] |
+| [Line] | [Amount] | [%] |
+| **Total packaged unit COGS** | **[Sum, as in section 4]** | **100%** |
+
+**Largest cost and what would reduce it** [Name the biggest slice and how it could shrink, e.g. a cheaper part, a larger run or another shipping method.]
+
+**Quote source and chart attachment name** [Link the quote or checkout and name the chart image]
+
+## 6. First 100 sales and decision
 
 | Selling and fulfillment costs per sale | One-time launch costs | Result after 100 sales |
 | ---: | ---: | ---: |
@@ -165,7 +126,7 @@ For example, a $48 board and $2 packaging give $50 unit COGS. The 2× target is 
 
 At a $100 price and $50 unit COGS, $10 in fees and fulfillment leaves $40 per sale. The first 100 sales can cover $4,000 in one-time launch costs.
 
-**Why would a buyer choose ours at the proposed price?** [Name the strongest alternative. Compare its price and the feature that matters most. If ours costs more, give evidence that the buyer values the difference.]
+**Why would a buyer choose ours at the proposed price?** [Name the strongest alternative from sections 7 to 9. Compare its price and the feature that matters most. If ours costs more, give evidence that the buyer values the difference.]
 
 **Recommendation** [Proceed / Revise / Pass]
 
@@ -176,3 +137,68 @@ At a $100 price and $50 unit COGS, $10 in fees and fulfillment leaves $40 per sa
 Post one message with the completed **PDF or Markdown worksheet**, **at least one product render or sketch**, and **one image for each of the three alternatives**. Embed the images, attach them or link files reviewers can open. Include the alternative price sources and the cost estimate in the worksheet.
 
 > I propose **[product]** for **[buyer]** at **[selling price]**. Our unit COGS at 100 units is **[amount]**, and our result after the first 100 sales is **[profit, break-even or loss in currency]**. The strongest alternative is **[name]** at **[price]**. Buyers would choose ours because **[specific reason]**. I recommend **[proceed / revise / pass]**. [Worksheet and images]
+## 7. Alternative 1
+
+Price the three closest ways the buyer could do the same job, including DIY. Use the same currency as section 1. The decision in section 6 compares against these. Compare equivalent configurations and include required accessories.
+
+| Product or workaround and configuration | Comparable unit price | Listing URL or itemized cost source | Date checked |
+| --- | ---: | --- | --- |
+| [Name, model and contents] | [Amount] | [Link or attachment] | [Date] |
+
+**Photo, listing screenshot or DIY sketch** — Show the configuration you priced.
+
+<table>
+<tr><td width="900" height="400">
+
+<!-- Insert the image for alternative 1 here. -->
+&nbsp;
+
+</td></tr>
+</table>
+
+**Image source or attachment name** [Listing link, photo credit or filename]
+
+**Trade-off against our product** [What price or feature difference would this buyer care about?]
+
+## 8. Alternative 2
+
+| Product or workaround and configuration | Comparable unit price | Listing URL or itemized cost source | Date checked |
+| --- | ---: | --- | --- |
+| [Name, model and contents] | [Amount] | [Link or attachment] | [Date] |
+
+**Photo, listing screenshot or DIY sketch** — Show the configuration you priced.
+
+<table>
+<tr><td width="900" height="400">
+
+<!-- Insert the image for alternative 2 here. -->
+&nbsp;
+
+</td></tr>
+</table>
+
+**Image source or attachment name** [Listing link, photo credit or filename]
+
+**Trade-off against our product** [What price or feature difference would this buyer care about?]
+
+## 9. Alternative 3
+
+| Product or workaround and configuration | Comparable unit price | Listing URL or itemized cost source | Date checked |
+| --- | ---: | --- | --- |
+| [Name, model and contents] | [Amount] | [Link or attachment] | [Date] |
+
+**Photo, listing screenshot or DIY sketch** — Show the configuration you priced.
+
+<table>
+<tr><td width="900" height="400">
+
+<!-- Insert the image for alternative 3 here. -->
+&nbsp;
+
+</td></tr>
+</table>
+
+**Image source or attachment name** [Listing link, photo credit or filename]
+
+**Trade-off against our product** [What price or feature difference would this buyer care about?]
+
