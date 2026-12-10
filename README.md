@@ -10,4 +10,5 @@ basic processes at a company. This repo is tscircuit's handbook!
 - [Using Yalc for Local Development](./guides/using-yalc.md)
 - [Preparing for Design Review](./guides/preparing-for-design-review.md)
 - Product Proposal Worksheet · [Fillable PDF](./guides/product-proposal.pdf) · [Markdown template](./guides/product-proposal.md)
+- [Standard Process for Graphics Debugging](./guides/graphics-debugging.md)
 - [Receiving Contributor Sponsorships on Open Collective](./guides/receiving-contributor-sponsorships.md)
