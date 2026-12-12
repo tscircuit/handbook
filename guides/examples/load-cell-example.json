@@ -1,0 +1,22 @@
+{
+  "product": "USB-C Load Cell Controller",
+  "scope": "One packaged CH552E + HX711 controller board; load cell, USB cable, sensor cable and enclosure are not included.",
+  "production_quantity": 100,
+  "currency": "USD",
+  "source_repository": "rushabhcodes/usb-c-load-cell",
+  "source_revision": "828280dca59f8f5c70cc8d5c5c7c47d7d37002c8",
+  "bom_source_path": "research/bom.csv",
+  "exported_bom_path": "output/bom.csv",
+  "price_status": "Cached supplier reference prices; quantity tiers are unknown. These are illustrative inputs, not a confirmed quote for 100 boards.",
+  "manufacturing_costs": [
+    {"name": "PCB fabrication", "batch_cost_usd": "35.00", "status": "Illustrative assumption"},
+    {"name": "PCB assembly (placement only)", "batch_cost_usd": "45.00", "status": "Illustrative assumption"},
+    {"name": "Setup / feeder fees", "batch_cost_usd": "30.00", "status": "Illustrative assumption"},
+    {"name": "Electrical testing", "batch_cost_usd": "20.00", "status": "Illustrative assumption"}
+  ],
+  "other_costs": [
+    {"name": "Packaging", "per_unit_cost_usd": "0.15", "status": "Illustrative assumption"},
+    {"name": "Inbound freight", "batch_cost_usd": "25.00", "status": "Illustrative assumption"},
+    {"name": "Duties", "batch_cost_usd": "10.00", "status": "Illustrative assumption"}
+  ]
+}

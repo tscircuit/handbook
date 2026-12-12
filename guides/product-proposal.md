@@ -99,6 +99,8 @@ Show where the packaged unit cost at 100 units goes, as a pie chart with **separ
 - **Chart labels:** Label each slice or its legend entry with the cost line, amount per sellable unit and percentage of total packaged unit COGS. Use a numbered legend if the labels are crowded; keep every component itemized in the table.
 - **Check the total:** Do not use a single "assembled board," "components" or "manufacturing" slice. Replace the section 4 board subtotal with its component and manufacturing breakdown; do not add that subtotal again. Include unpriced parts as identified estimates and count each cost once. The slices and table must sum to the packaged unit COGS in section 4 and 100%.
 
+See the [USB-C load cell controller before-and-after example](examples/product-proposal-load-cell.md) for charts and a full component price table, using cached reference prices and explicitly assumed manufacturing costs. A [PDF version](examples/product-proposal-load-cell.pdf) is also available.
+
 <table>
 <tr><td width="900" height="400">
 
