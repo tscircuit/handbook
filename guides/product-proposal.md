@@ -72,7 +72,7 @@ For a JLCPCB board estimate, replace `board.circuit.tsx` with your design file a
 tsci quote estimate board.circuit.tsx --quantity 100 --assembled 100
 ```
 
-Use the **grand total per assembled board** for the board line. Check the estimate for unpriced parts. Add those and any costs outside the estimate. Count freight and duties once. [tsci quote options](https://github.com/tscircuit/cli/blob/main/cli/quote/shared.ts)
+Use the **grand total per assembled board** for the board line; itemize it in section 5. Check the estimate for unpriced parts. Add those and any costs outside the estimate. Count freight and duties once. [tsci quote options](https://github.com/tscircuit/cli/blob/main/cli/quote/shared.ts)
 
 | Cost per unit | At 100 units |
 | --- | ---: |
@@ -92,12 +92,20 @@ For example, a $48 board and $2 packaging give $50 unit COGS. The 2× target is 
 
 ## 5. Cost breakdown
 
-Show where the packaged unit cost at 100 units goes, as a pie chart of the cost lines. Use the same quote as section 4.
+Use section 4's quote. Make a pie chart of costs for **one packaged unit at a 100-unit run**.
+
+<!--
+- One slice per distinct BOM part and per manufacturing charge (PCB fabrication, assembly, setup, testing). Combine identical parts. **Never use a whole-board slice.**
+- Table: name/part number, quantity, price each, quantity × price, share (%). Label slices or legend with name, cost and %.
+- Divide batch charges by 100. Include enclosure, packaging, freight, duties and other unit costs once. Match section 4 COGS and 100%; never add the board subtotal again.
+- Similar shades for components; a different color family for manufacturing.
+- Mark estimates and cite their sources; distinguish them from confirmed quotes. Add rows or attach a continuation sheet as needed.
+-->
 
 <table>
 <tr><td width="900" height="400">
 
-<!-- Insert the cost breakdown pie chart here. -->
+<!-- Insert the pie chart with separate component and manufacturing cost slices here. -->
 &nbsp;
 
 </td></tr>
@@ -105,12 +113,12 @@ Show where the packaged unit cost at 100 units goes, as a pie chart of the cost 
 
 **Cost lines per unit at 100 units**
 
-| Cost line | Per unit | Share of total |
-| --- | ---: | ---: |
-| [Line, e.g. main chip, PCB fab, shipping and duty] | [Amount] | [%] |
-| [Line] | [Amount] | [%] |
-| [Line] | [Amount] | [%] |
-| **Total packaged unit COGS** | **[Sum, as in section 4]** | **100%** |
+| Component / charge | Qty/unit | Price each | Cost/unit | Share | Quoted / estimate |
+| --- | ---: | ---: | ---: | ---: | --- |
+| [Part name / number; one row per distinct part] | [Qty] | [Price] | [Qty × price] | [%] | [Basis / source] |
+| [Manufacturing charge; one row each] | — | — | [Per-unit cost] | [%] | [Basis / source] |
+| [Other unit cost; one row each] | — | — | [Per-unit cost] | [%] | [Basis / source] |
+| **Total packaged unit COGS** | | | **[Sum, as in section 4]** | **100%** | |
 
 **Largest cost and what would reduce it** [Name the biggest slice and how it could shrink, e.g. a cheaper part, a larger run or another shipping method.]
 
