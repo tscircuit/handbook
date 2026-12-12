@@ -24,6 +24,8 @@ The **$3.2450 assembled-board slice** hides $1.9450 of components and $1.3000 of
 
 ![After: 15 separate BOM part slices, four manufacturing slices, packaging, inbound freight and duties](load-cell-cost-after.png)
 
+PCB components use related blue shades; manufacturing charges use orange shades. Packaging, inbound freight and duties have distinct colors that stay consistent between the two charts. Each component and charge keeps its own slice and labeled legend entry.
+
 Repeated copies of the same part share one slice. For example, eight 100 nF capacitors at $0.0141 each contribute **$0.1128 per board**. The 100-board run needs 800 of these capacitors; their actual quantity-tier price still needs confirmation.
 
 | Component / cost line | References | Part number / supplier code | Quantity per unit | Price per component | Cost per packaged unit | Share | Source / assumption |

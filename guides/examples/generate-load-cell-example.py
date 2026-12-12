@@ -72,6 +72,7 @@ def load_costs():
             "amount": quantity * unit_price,
             "status": "Cached reference",
             "basis": "Cached reference; 100-board tier unconfirmed",
+            "category": "components",
         })
     for category in ["manufacturing_costs", "other_costs"]:
         for item in CONFIG[category]:
@@ -85,12 +86,25 @@ def load_costs():
             rows.append({
                 "name": item["name"], "amount": amount,
                 "status": item["status"], "basis": basis,
+                "category": category,
             })
     assert len(bom) == 15
     assert sum(int(item["quantity_per_board"]) for item in bom) == 26
     assert len({item["jlc_code"] for item in bom}) == 15
     assert len(rows) == 22
     return rows
+
+
+def assign_colors(rows):
+    for category, cmap_name in [("components", "Blues"), ("manufacturing_costs", "Oranges")]:
+        members = [row for row in rows if row["category"] == category]
+        cmap = plt.get_cmap(cmap_name)
+        for index, row in enumerate(members):
+            row["color"] = cmap(.4 + .5 * index / max(len(members) - 1, 1))
+    other_colors = {"Packaging": "#2a9d8f", "Inbound freight": "#7c3aed", "Duties": "#64748b"}
+    for row in rows:
+        if row["category"] == "other_costs":
+            row["color"] = other_colors[row["name"]]
 
 
 def draw_chart(rows, total, state):
@@ -124,6 +138,8 @@ def draw_chart(rows, total, state):
         if state == "before" else
         "All 15 BOM parts and four manufacturing charges remain separate, including tiny slices."
     )
+    if state == "after":
+        fig.text(.045, .165, "Blue shades: PCB components  |  Orange shades: manufacturing", color=MUTED, size=11)
     fig.text(.045, .12, caption, color=INK, size=12)
     fig.text(.045, .085, "Illustrative comparison: cached part prices + assumed manufacturing and other costs; not a supplier quote.", color=MUTED, size=10.3)
     fig.text(.045, .057, "Same product and total in both charts. Percentages are rounded; chart areas use unrounded costs.", color=MUTED, size=10.3)
@@ -207,6 +223,8 @@ The **$3.2450 assembled-board slice** hides {money(parts)} of components and $1.
 
 ![After: 15 separate BOM part slices, four manufacturing slices, packaging, inbound freight and duties](load-cell-cost-after.png)
 
+PCB components use related blue shades; manufacturing charges use orange shades. Packaging, inbound freight and duties have distinct colors that stay consistent between the two charts. Each component and charge keeps its own slice and labeled legend entry.
+
 Repeated copies of the same part share one slice. For example, eight 100 nF capacitors at $0.0141 each contribute **$0.1128 per board**. The 100-board run needs 800 of these capacitors; their actual quantity-tier price still needs confirmation.
 
 | Component / cost line | References | Part number / supplier code | Quantity per unit | Price per component | Cost per packaged unit | Share | Source / assumption |
@@ -243,9 +261,7 @@ python guides/examples/generate-load-cell-example.py
 
 def main():
     rows = load_costs()
-    palette = list(plt.get_cmap("tab20").colors) + ["#556b2f", "#7c3aed"]
-    for row, color in zip(rows, palette):
-        row["color"] = color
+    assign_colors(rows)
     total = sum(row["amount"] for row in rows)
     board = sum(row["amount"] for row in rows[:-3])
     before = [{"name": "Assembled board", "amount": board, "color": "#1555a1"}] + rows[-3:]
