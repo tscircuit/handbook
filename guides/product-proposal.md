@@ -99,6 +99,7 @@ Use section 4's quote. Make a pie chart of costs for **one packaged unit at a 10
 - Table: name/part number, quantity, price each, quantity × price, share (%). Label slices or legend with name, cost and %.
 - Divide batch charges by 100. Include enclosure, packaging, freight, duties and other unit costs once. Match section 4 COGS and 100%; never add the board subtotal again.
 - Similar shades for components; a different color family for manufacturing.
+- Mark estimates and cite their sources; distinguish them from confirmed quotes. Add rows or attach a continuation sheet as needed.
 -->
 
 <table>
@@ -112,12 +113,12 @@ Use section 4's quote. Make a pie chart of costs for **one packaged unit at a 10
 
 **Cost lines per unit at 100 units**
 
-| Cost line | Qty/unit | Price each | Cost/unit | Share |
-| --- | ---: | ---: | ---: | ---: |
-| [Part name / number; one row per distinct part] | [Qty] | [Price] | [Qty × price] | [%] |
-| [Manufacturing charge; one row each] | — | — | [Per-unit cost] | [%] |
-| [Other unit cost; one row each] | — | — | [Per-unit cost] | [%] |
-| **Total packaged unit COGS** | | | **[Sum, as in section 4]** | **100%** |
+| Component / charge | Qty/unit | Price each | Cost/unit | Share | Quoted / estimate |
+| --- | ---: | ---: | ---: | ---: | --- |
+| [Part name / number; one row per distinct part] | [Qty] | [Price] | [Qty × price] | [%] | [Basis / source] |
+| [Manufacturing charge; one row each] | — | — | [Per-unit cost] | [%] | [Basis / source] |
+| [Other unit cost; one row each] | — | — | [Per-unit cost] | [%] | [Basis / source] |
+| **Total packaged unit COGS** | | | **[Sum, as in section 4]** | **100%** | |
 
 **Largest cost and what would reduce it** [Name the biggest slice and how it could shrink, e.g. a cheaper part, a larger run or another shipping method.]
 
