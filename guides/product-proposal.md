@@ -72,7 +72,7 @@ For a JLCPCB board estimate, replace `board.circuit.tsx` with your design file a
 tsci quote estimate board.circuit.tsx --quantity 100 --assembled 100
 ```
 
-Use the **grand total per assembled board** for the board line. Check the estimate for unpriced parts. Add those and any costs outside the estimate. Count freight and duties once. [tsci quote options](https://github.com/tscircuit/cli/blob/main/cli/quote/shared.ts)
+Use the **grand total per assembled board** for the board line in this summary. Keep the itemized component prices and manufacturing charges for the breakdown in section 5. Check the estimate for unpriced parts. Add those and any costs outside the estimate. Count freight and duties once. [tsci quote options](https://github.com/tscircuit/cli/blob/main/cli/quote/shared.ts)
 
 | Cost per unit | At 100 units |
 | --- | ---: |
@@ -92,12 +92,17 @@ For example, a $48 board and $2 packaging give $50 unit COGS. The 2× target is 
 
 ## 5. Cost breakdown
 
-Show where the packaged unit cost at 100 units goes, as a pie chart of the cost lines. Use the same quote as section 4.
+Show where the packaged unit cost at 100 units goes, as a pie chart with **separate slices for each component and each manufacturing cost**. Use the same quote as section 4 and express every amount as a cost for **one packaged, sellable unit** at that production quantity.
+
+- **Components:** Give each distinct BOM part its own slice, identified by its name or part number. Show its quantity per sellable unit, price per component at the 100-unit production quantity, and extended cost (quantity × component price) in the table below. Repeated copies of the same part can share one slice using their combined cost. For example, two connectors at $0.40 each contribute a $0.80 slice per sellable unit.
+- **Manufacturing:** Show PCB fabrication, PCB assembly, setup fees, testing and any other applicable manufacturing charges as separate slices. Divide batch charges by 100 to get their cost per sellable unit. Keep enclosure, accessories, final assembly, packaging, inbound freight and duties separate too, where applicable.
+- **Chart labels:** Label each slice or its legend entry with the cost line, amount per sellable unit and percentage of total packaged unit COGS. Use a numbered legend if the labels are crowded; keep every component itemized in the table.
+- **Check the total:** Do not use a single "assembled board," "components" or "manufacturing" slice. Replace the section 4 board subtotal with its component and manufacturing breakdown; do not add that subtotal again. Include unpriced parts as identified estimates and count each cost once. The slices and table must sum to the packaged unit COGS in section 4 and 100%.
 
 <table>
 <tr><td width="900" height="400">
 
-<!-- Insert the cost breakdown pie chart here. -->
+<!-- Insert the pie chart with separate component and manufacturing cost slices here. -->
 &nbsp;
 
 </td></tr>
@@ -105,12 +110,15 @@ Show where the packaged unit cost at 100 units goes, as a pie chart of the cost 
 
 **Cost lines per unit at 100 units**
 
-| Cost line | Per unit | Share of total |
-| --- | ---: | ---: |
-| [Line, e.g. main chip, PCB fab, shipping and duty] | [Amount] | [%] |
-| [Line] | [Amount] | [%] |
-| [Line] | [Amount] | [%] |
-| **Total packaged unit COGS** | **[Sum, as in section 4]** | **100%** |
+| Component or cost line | Quantity per sellable unit | Price per component | Cost per sellable unit | Share of total |
+| --- | ---: | ---: | ---: | ---: |
+| [Component name / part number] | [Quantity] | [Price at 100-unit production quantity] | [Quantity × price] | [%] |
+| [Next component; add a row for each distinct BOM part] | [Quantity] | [Price] | [Quantity × price] | [%] |
+| PCB fabrication | — | — | [Per-board cost] | [%] |
+| PCB assembly | — | — | [Batch charge ÷ 100, if quoted per batch] | [%] |
+| [Setup, testing or other manufacturing charge; one row each] | — | — | [Per-unit cost, or batch charge ÷ 100] | [%] |
+| [Enclosure, accessories, final assembly, packaging, freight or duty; one row each] | — | — | [Per-unit cost] | [%] |
+| **Total packaged unit COGS** | | | **[Sum, as in section 4]** | **100%** |
 
 **Largest cost and what would reduce it** [Name the biggest slice and how it could shrink, e.g. a cheaper part, a larger run or another shipping method.]
 
