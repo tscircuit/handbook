@@ -94,10 +94,12 @@ For example, a $48 board and $2 packaging give $50 unit COGS. The 2× target is 
 
 Use section 4's quote. Make a pie chart of costs for **one packaged unit at a 100-unit run**.
 
+<!--
 - One slice per distinct BOM part and per manufacturing charge (PCB fabrication, assembly, setup, testing). Combine identical parts. **Never use a whole-board slice.**
 - Table: name/part number, quantity, price each, quantity × price, share (%). Label slices or legend with name, cost and %.
 - Divide batch charges by 100. Include enclosure, packaging, freight, duties and other unit costs once. Match section 4 COGS and 100%; never add the board subtotal again.
 - Similar shades for components; a different color family for manufacturing.
+-->
 
 <table>
 <tr><td width="900" height="400">
